@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SS-Dispatch</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar" aria-label="Spreadsheet controls">
+        <div>
+          <p class="eyebrow">Lightweight Sheet</p>
+          <h1>SS-Dispatch</h1>
+        </div>
+
+        <div class="toolbar">
+          <button id="addRowBtn" type="button">Add row</button>
+          <button id="addColumnBtn" type="button">Add column</button>
+          <button id="deleteSelectedBtn" type="button" class="danger">
+            Delete selected
+          </button>
+          <button id="resetBtn" type="button" class="ghost">Reset</button>
+        </div>
+      </section>
+
+      <section class="sheet-actions" aria-label="Import and export controls">
+        <button id="exportJsonBtn" type="button">Export JSON</button>
+        <button id="exportCsvBtn" type="button">Export CSV</button>
+        <button id="savePdfBtn" type="button">Save PDF</button>
+        <label class="file-button" for="jsonFileInput">Import JSON</label>
+        <input id="jsonFileInput" type="file" accept="application/json,.json" />
+      </section>
+
+      <section class="sheet-panel" aria-label="Editable spreadsheet">
+        <div class="status-row">
+          <span id="selectionStatus">No row or column selected</span>
+          <span id="saveStatus">Saved locally</span>
+        </div>
+
+        <div class="table-wrap">
+          <table id="spreadsheet" aria-label="SS-Dispatch table"></table>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
